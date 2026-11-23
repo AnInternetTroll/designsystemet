@@ -55,6 +55,10 @@ import { RoiCalculator } from '../roi-calculator/roi-calcuator';
 import { VideoCard } from '../video-card/video-card';
 import classes from './mdx-components.module.css';
 
+export const MdxHeading = (props: HeadingProps) => (
+  <Heading className={classes.heading} {...props} />
+);
+
 const defaultComponents = {
   VideoCard,
   Alert,
@@ -78,22 +82,22 @@ const defaultComponents = {
   TableFoot,
   TableCell,
   h1: (props: HeadingProps) => (
-    <Heading className={classes.heading} level={1} data-size='xl' {...props} />
+    <MdxHeading level={1} data-size='xl' {...props} />
   ),
   h2: (props: HeadingProps) => (
-    <Heading className={classes.heading} level={2} data-size='md' {...props} />
+    <MdxHeading level={2} data-size='md' {...props} />
   ),
   h3: (props: HeadingProps) => (
-    <Heading className={classes.heading} level={3} data-size='sm' {...props} />
+    <MdxHeading level={3} data-size='sm' {...props} />
   ),
   h4: (props: HeadingProps) => (
-    <Heading className={classes.heading} level={4} data-size='xs' {...props} />
+    <MdxHeading level={4} data-size='xs' {...props} />
   ),
   h5: (props: HeadingProps) => (
-    <Heading className={classes.heading} level={5} data-size='xs' {...props} />
+    <MdxHeading level={5} data-size='xs' {...props} />
   ),
   h6: (props: HeadingProps) => (
-    <Heading className={classes.heading} level={6} data-size='xs' {...props} />
+    <MdxHeading level={6} data-size='xs' {...props} />
   ),
   ol: (props: ListOrderedProps) => <ListOrdered {...props} />,
   ul: (props: ListUnorderedProps) => <ListUnordered {...props} />,

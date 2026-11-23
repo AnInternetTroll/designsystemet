@@ -17,6 +17,8 @@
     },
     "./theme.css": "./dist/theme/designsystemet.css",
     "./theme/*": "./dist/theme/*",
+    "./CHANGELOG.md": "./CHANGELOG.md",
+    "./package.json": "./package.json",
     ".": {
       "types": "./types.d.ts",
       "default": "./dist/src/index.css"
@@ -30,7 +32,9 @@
   "files": [
     "./types.d.ts",
     "theme/types.d.ts",
-    "dist"
+    "dist",
+    "package.json",
+    "CHANGELOG.md"
   ],
   "publishConfig": {
     "access": "public"

@@ -48,6 +48,12 @@ export default [
           route('/:file', 'routes/blog/page.tsx'),
         ]),
       ]),
+      ...prefix('/changelog', [
+        route('/', 'routes/changelog/page.tsx'),
+        layout('./layouts/changelog/layout.tsx', [
+          route('/:package', 'routes/changelog/changelog.tsx'),
+        ]),
+      ]),
       ...prefix('/fundamentals', [
         layout('./layouts/fundamentals/layout.tsx', [
           route('/', 'routes/fundamentals/fundamentals.tsx', {

@@ -252,7 +252,10 @@ function markdownLocation(location, req) {
  * with YAML front-matter metadata.
  */
 export function markdownNegotiation(req, res, next) {
-  if (req.method !== 'GET' && req.method !== 'HEAD') {
+  if (
+    (req.method !== 'GET' && req.method !== 'HEAD') ||
+    req.url.includes('CHANGELOG.md')
+  ) {
     return next();
   }
 

@@ -100,10 +100,14 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/esm/tooltip/tooltip.js",
       "require": "./dist/cjs/tooltip/tooltip.cjs"
-    }
+    },
+    "./package.json": "./package.json",
+    "./CHANGELOG.md": "./CHANGELOG.md"
   },
   "files": [
-    "dist/**"
+    "dist/**",
+    "package.json",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "start": "vite --config=./vite.config.ts --port=5174",

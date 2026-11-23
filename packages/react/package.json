@@ -27,10 +27,14 @@
     },
     "./react-types": {
       "types": "./dist/esm/react-types.d.ts"
-    }
+    },
+    "./package.json": "./package.json",
+    "./CHANGELOG.md": "./CHANGELOG.md"
   },
   "files": [
-    "dist/**"
+    "dist/**",
+    "package.json",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "build": "tsdown",

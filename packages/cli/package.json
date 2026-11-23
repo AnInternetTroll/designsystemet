@@ -15,7 +15,9 @@
   "type": "module",
   "sideEffects": false,
   "files": [
-    "./dist/**"
+    "./dist/**",
+    "package.json",
+    "CHANGELOG.md"
   ],
   "bin": "dist/bin/designsystemet.js",
   "exports": {
@@ -26,7 +28,8 @@
     "./types": {
       "import": "./dist/src/types.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./CHANGELOG.md": "./CHANGELOG.md"
   },
   "publishConfig": {
     "access": "public"
